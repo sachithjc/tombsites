@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Funeral Videos — In Remembrance</title>
+    <title>Shared Memories — In Remembrance</title>
 
     <style>
         :root {
@@ -53,42 +53,31 @@
             font-size: 1.02rem;
             line-height: 1.6;
             text-align: justify;
-            margin: 0 auto 26px;
+            margin: 0 auto 30px;
             max-width: 66ch;
         }
 
-        .video-section {
-            margin-top: 32px;
-        }
-
-        .video-title {
+        .testimonial {
+            margin: 28px auto;
+            max-width: 66ch;
+            text-align: left;
             font-size: 1rem;
-            margin: 0 0 10px;
-            font-weight: 500;
+            line-height: 1.6;
+            padding-left: 16px;
+            border-left: 2px solid rgba(0, 0, 0, 0.12);
         }
 
-        .video-wrap {
-            position: relative;
-            width: 100%;
-            padding-bottom: 56.25%;
-            /* 16:9 */
-            margin-bottom: 28px;
-            border-radius: 8px;
-            overflow: hidden;
-            background: rgba(0, 0, 0, 0.05);
+        .testimonial p {
+            margin: 0 0 8px;
         }
 
-        .video-wrap iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border: 0;
+        .attribution {
+            font-size: 0.9rem;
+            color: var(--muted);
         }
 
         .small {
-            margin-top: 22px;
+            margin-top: 34px;
             font-size: 0.9rem;
             color: var(--muted);
             opacity: 0.9;
@@ -109,6 +98,15 @@
         .nav a:hover {
             opacity: 1;
             text-decoration: underline;
+        }
+
+        .main-photo {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 18px;
+            display: block;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
 
         @media (max-width: 420px) {
@@ -137,41 +135,41 @@
     <div class="page">
         <div class="card">
 
-            <h1>Funeral Videos</h1>
+            <h1>Shared Memories</h1>
 
+            <img src="../assets/main_timeline_photos/veranda.jpg" alt="veranda" class="main-photo">
             <p class="lead">
-                This page holds recordings from the funeral services, shared here for family and friends
-                who may wish to watch, remember, or revisit these moments in their own time.
-                Please feel free to watch quietly and at your own pace.
+                This page brings together memories and reflections shared by family, friends,
+                and those whose lives were touched by Benjamin Abraham and Molly Benjamin.
+                Each message is shared with care and gratitude.
             </p>
 
-            <div class="video-section">
-
-                <p class="video-title">Funeral Service of Benjamin Abraham</p>
-                <div class="video-wrap">
-                    <iframe src="https://www.youtube.com/embed/i4ge3ehvYNM" title="Benjamin Abraham Funeral Service"
-                        allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen>
-                    </iframe>
-                </div>
-
+            <!-- Testimonial 1 -->
+            <div class="testimonial">
+                <p>
+                    He always had time to listen, no matter how busy the day was.
+                    Conversations with him felt steady and grounding, like being at home.
+                </p>
+                <div class="attribution">— Family friend</div>
             </div>
 
-            <div class="video-section">
-
-                <p class="video-title">Funeral Service of Molly Benjamin</p>
-                <div class="video-wrap">
-                    <iframe src="https://www.youtube.com/embed/zbIUgoYn90s" title="Molly Benjamin Funeral Service"
-                        allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen>
-                    </iframe>
-                </div>
-
+            <!-- Testimonial 2 -->
+            <div class="testimonial">
+                <p>
+                    Her kindness was quiet but constant. She noticed the small things
+                    and made people feel remembered.
+                </p>
+                <div class="attribution">— Neighbour</div>
             </div>
+
+            <!-- Add more testimonials below by copying the block above -->
 
             <p class="small">
-                With remembrance and respect.
+                This page is updated from time to time as memories are shared.
             </p>
+
             <div class="nav">
-                <a href="index.html">Home</a>
+                <a href="../index.html">Home</a>
                 ·
                 <a href="funerals.html">Funeral Videos</a>
                 ·

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nRefactor folder structure for cleaner organization\n\n- Move HTML pages to pages/ directory\n- Move images to assets/main_timeline_photos/\n- Move gallery photos to assets/gallery_photos/\n- Update all file path references in HTML files\n- Remove unused v_1.html and preview.html\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
+    ]
+  }
+}
