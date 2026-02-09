@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Shared Memories — In Remembrance</title>
+    <title>Contact — In Remembrance</title>
 
     <style>
         :root {
@@ -53,34 +53,56 @@
             font-size: 1.02rem;
             line-height: 1.6;
             text-align: justify;
-            margin: 0 auto 30px;
+            margin: 0 auto 26px;
             max-width: 66ch;
         }
 
-        .testimonial {
-            margin: 28px auto;
-            max-width: 66ch;
-            text-align: left;
+        .main-photo {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 18px;
+            display: block;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-box {
+            margin-top: 26px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .email {
+            display: inline-block;
+            margin-top: 12px;
             font-size: 1rem;
-            line-height: 1.6;
-            padding-left: 16px;
-            border-left: 2px solid rgba(0, 0, 0, 0.12);
+            color: var(--fg);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+            padding-bottom: 2px;
         }
 
-        .testimonial p {
-            margin: 0 0 8px;
-        }
-
-        .attribution {
-            font-size: 0.9rem;
-            color: var(--muted);
+        .email:hover {
+            border-bottom-color: rgba(0, 0, 0, 0.6);
         }
 
         .small {
-            margin-top: 34px;
+            margin-top: 22px;
             font-size: 0.9rem;
             color: var(--muted);
             opacity: 0.9;
+        }
+
+        .form-wrap {
+            margin: 28px auto;
+            max-width: 100%;
+        }
+
+        .form-wrap iframe {
+            width: 100%;
+            height: 1100px;
+            border: 0;
         }
 
         .nav {
@@ -100,14 +122,6 @@
             text-decoration: underline;
         }
 
-        .main-photo {
-            width: 100%;
-            height: auto;
-            border-radius: 8px;
-            margin-top: 18px;
-            display: block;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
 
         @media (max-width: 420px) {
             .card {
@@ -135,41 +149,24 @@
     <div class="page">
         <div class="card">
 
-            <h1>Shared Memories</h1>
+            <h1>Reach out to us!</h1>
 
-            <img src="veranda.jpg" alt="veranda" class="main-photo">
+            <img src="../assets/main_timeline_photos/family.png" alt="In Loving Memory" class="main-photo">
+
             <p class="lead">
-                This page brings together memories and reflections shared by family, friends,
-                and those whose lives were touched by Benjamin Abraham and Molly Benjamin.
-                Each message is shared with care and gratitude.
+                Thank you for visiting our website. If you are here because you are considering creating a similar
+                website for someone you love, you are welcome to reach out. These memorial spaces are made slowly and
+                thoughtfully, shaped by stories, images, and care.
             </p>
 
-            <!-- Testimonial 1 -->
-            <div class="testimonial">
-                <p>
-                    He always had time to listen, no matter how busy the day was.
-                    Conversations with him felt steady and grounding, like being at home.
-                </p>
-                <div class="attribution">— Family friend</div>
+            <div class="contact-box">
+                <p>You can reach us at:</p>
+                <a href="mailto:sachith.cheruvatur@gmail.com" class="email">
+                    sachith.cheruvatur@gmail.com
+                </a>
             </div>
-
-            <!-- Testimonial 2 -->
-            <div class="testimonial">
-                <p>
-                    Her kindness was quiet but constant. She noticed the small things
-                    and made people feel remembered.
-                </p>
-                <div class="attribution">— Neighbour</div>
-            </div>
-
-            <!-- Add more testimonials below by copying the block above -->
-
-            <p class="small">
-                This page is updated from time to time as memories are shared.
-            </p>
-
             <div class="nav">
-                <a href="index.html">Home</a>
+                <a href="../index.html">Home</a>
                 ·
                 <a href="funerals.html">Funeral Videos</a>
                 ·
@@ -185,6 +182,7 @@
                 ·
                 <a href="contact_us.html">Contact</a>
             </div>
+
 
         </div>
     </div>
